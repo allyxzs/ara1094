@@ -1,0 +1,7 @@
+{
+  "scenarios": [
+    {"name": "Conservative", "population": 120000, "water_coverage_pct": 88, "sewage_coverage_pct": 64, "losses_pct": 38, "treatment_pct": 75, "investment_million_per_year": 8, "years": 10, "target_coverage_pct": 94, "target_losses_pct": 32},
+    {"name": "Balanced", "population": 120000, "water_coverage_pct": 88, "sewage_coverage_pct": 64, "losses_pct": 38, "treatment_pct": 75, "investment_million_per_year": 18, "years": 10, "target_coverage_pct": 98, "target_losses_pct": 25},
+    {"name": "Accelerated", "population": 120000, "water_coverage_pct": 88, "sewage_coverage_pct": 64, "losses_pct": 38, "treatment_pct": 75, "investment_million_per_year": 32, "years": 10, "target_coverage_pct": 100, "target_losses_pct": 18}
+  ]
+}
